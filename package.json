@@ -1,0 +1,26 @@
+{
+  "name": "ca2",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@babel/core": "^7.29.16",
+    "@babel/preset-env": "^7.29.14",
+    "babel-jest": "^30.5.2",
+    "jest": "^30.5.2",
+    "jest-environment-jsdom": "^30.5.2",
+    "vite": "^6.4.6"
+  },
+  "dependencies": {
+    "firebase": "^11.10.0"
+  }
+}
